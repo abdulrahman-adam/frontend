@@ -10,14 +10,7 @@ const projects = [
     isOnline: "https://www.ayacodia.com/",
     file: "../../public/downloads/project.zip",
   },
-  {
-    id: 2,
-    name: "Books Store",
-    description: "Une Application mobile pour publier et parcourir des livres.",
-    languages: "React Native, Node.js/Express et MongoDB",
-    isOnline: null, // not online
-    file: "../../public/downloads/books.zip",
-  },
+ 
   {
     id: 3,
     name: "Publier",
